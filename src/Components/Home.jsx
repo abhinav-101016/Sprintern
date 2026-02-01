@@ -204,7 +204,7 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* ================= OUR COURSES CAROUSEL ================= */}
+     
       <div className="max-w-7xl mx-auto px-6 pb-28">
         <h2 className="text-4xl font-bold text-center mb-14">
           Our <span className="text-blue-600">Courses</span>
